@@ -39,6 +39,7 @@ window.ADVIENTO = {
         "     · Como has visto, en la pantalla principal de la web hay 24 sobres con su número correspondiente. Cada día se irá desbloqueando uno. En principio, se desbloquean a partir de las 00:00 de cada día, pero puedes abrirlo cuando te apetezca.",
         "     · Dentro de cada sobre habrá algo para ese día, prefiero no contarte que tipo de cosas hay para que sea más sorpresa.",
         "     · En el sobre de algunos días, te dirá que tienes que coger algo de la caja. MUY IMPORTANTE: no seas tramposa y no mires el resto de cosas que hay dentro. Lo sabré y tendremos problemas...",
+        "     · Cuando termines de leer esto, puedes levantar el papel que había debajo del sobre y ver lo que hay dentro.",
         "No esperes gran cosa (que ya sabes como gasto y que futbolista no soy...) pero esperes que te guste y que se te hagan un poquito más amenos estos días tan especiales que no podemos vernos.",
         "Son nuestras primeras Navidades juntos y, aunque no podamos vernos tanto como nos gustaría, quería que tuvieras un recuerdo bonito de ellas. Tengo claro que eres la chica con la que quiero pasar todas las Navidades que me queden.",
         "Te quiero mucho Marina, eres la ilusión de mi vida."
@@ -63,14 +64,37 @@ window.ADVIENTO = {
       tipo: "tarjetas",
       etiqueta: "Para ti",
       titulo: "Cosas que me gustan de ti",
-      intro: "Cosas que me gustan de ti",
+      intro: "Buenos días amor. Como hay veces que se te olvida lo increible que eres, te voy a dejar por aquí algunas cosas que me gustan de ti. También he puesto otras que son cosas que me gustan hacer contigo, porque haces que sea especial. A ver si te entran en la cabeza de una vez...",
       contador: "puntos",
       ultima: null,
       tarjetas: [
-        "Que me digas te pienso mucho",
-        ["Que me cuentes con todo lujo de detalles cosas que te hacen muchísima ilusión.", "Se me cae la baba mirándote."],
-        ["Una tarjeta con varios párrafos.", "Se separan con una línea en blanco."],
-        "Último mensaje."
+        "Lo guapísima que eres.",
+        "Tienes la sonrisa más bonita del mundo.",
+        "Que me digas: 'te pienso mucho'.",
+        "La paz que me transmites.",
+        "Tus abrazos.",
+        "Tu forma de quererme.",
+        "La ilusión que le pones a todo lo que haces.",
+        "Lo cariñosa que eres.",
+        "Que me pongas la mano para que te la coja cuando vas andando delante de mi.",
+        "Me encanta tu pelo.",
+        "Eres divertidísima. Siempre me río mucho contigo y se que eres el alma de la fiesta.",
+        "Tus besos.",
+        "Cuando me tumbo encima tuya y me haces un masajito en la espalda.",
+        "Todo tu cuerpo. Eres la chica más sexy que conozco.",
+        "Hacer el amor contigo.",
+        "Cuando estamos juntos y de repente vienes y me abrazas. Como cuando en casa vienes por detrás y me abrazas en la cocina.",
+        "Tu manera de escucharme.",
+        "Estar tumbado en la cama contigo.",
+        "Las cosas tan bonitas que me haces sentir.",
+        "Cuando nos besamos en los semáforos en rojo.",
+        "Ir contigo a una librería.",
+        "Llamarnos antes de dormir y que me cuentes qué tal te ha ido el día.",
+        "Tu risa.",
+        "Tienes un culo ESPECTACULAR.",
+        "Eres muy empática, siempre te pones en el lugar de los demás y piensas en ellos.",
+        "Que me cuentes con todo lujo de detalles cosas que te hacen muchísima ilusión. Se me cae la baba mirándote.",
+        "Resumen: eres la chica más maravillosa que he conocido. Eres preciosa y tienes un corazón enorme. Eres la suerte de mi vida."
       ]
     },
 
@@ -103,12 +127,15 @@ window.ADVIENTO = {
 
     6: { // Lista colaborativa
       tipo: "post",
-      titulo: "Esto me hizo pensar en ti",
-      texto: ["Me lo encontré el otro día y me acordé de ti al instante."],
-      captura: { src: "", pie: "" },
-      enlace: "https://example.com",
-      boton: "Ver el post",
-      paquete: 2
+      titulo: "Para cantar en el coche",
+      texto: [
+        "Buenos días mi amor.",
+        "Se acabó la excusa de: 'no canto porque pones música que no me se' cuando vamos en el coche. He hecho esta lista de reproducción colaborativa en Spoti para que los dos vayamos metiendo canciones y asi tenerla lista para cuando hagamos algún viaje en el coche juntitos.",
+        "Pulsa el botón y añade las que quieras.",
+        "Te quiero muchísimo."
+      ],
+      enlace: "https://open.spotify.com/playlist/2dbz6slWGAP2NiNvFJI1iT?si=9c18149fe4294188&pt=67574635ca8dd0673792c21bd9299733",
+      boton: "Abrir en Spotify"
     },
 
     7: { // Noche de poesía
@@ -117,7 +144,7 @@ window.ADVIENTO = {
         instagram: "https://www.instagram.com/reel/DfdCgaeokDw/?obrf=MXZrYmIydWZyNTNlaw==",
         despues: ["Buenos días amor.", "Esta noche toca noche de poesías. No se si recuerdas el reel que te pasé de ir a comprar el mismo libro de poesías y escribirnos cosas dentro y luego cambiarnoslo, pues viendo ese post se me ocurrió esto.",
                   "Hoy no lo podremos hacer así, pero ese plan queda pendiente. La idea es que a lo largo del día busquemos cada uno una poesía (o varias) que nos recuerden a nosotros y esta noche en la llamada leernosla y explicarnos el por qué la hemos elegido.",
-                  "Me encantaría que quedase por escrito de alguna manera en una nota o en un papelito o algo así.", "Te quiero con locura"
+                  "Me encantaría que quedase por escrito de alguna manera en una nota o en un papelito o algo así.", "Te quiero con locura."
         ]
     },
 
@@ -147,10 +174,14 @@ window.ADVIENTO = {
     },
 
     9: { // Temas importants que hablar en una relación
-      tipo: "mensaje",
-      texto: [
-        "Buenos días amor."
-      ]
+        tipo: "post",
+        titulo: "¿Qué es lo más importante en una relación?",
+        instagram: "https://www.instagram.com/reel/DfDJ1b1BJ8I/?vrfl=MXJ5ZGtmbTdhYXVlMw==",
+        despues: ["Buenos días amor.", "El otro día me encontré este reel (que ahora tengo el algoritmo roto y solo me salen cosas así...) y me pareció un tema interesante.",
+                  "Es verdad que ya hemos hablado de estás cosas alguna vez, pero me parece muy importante. Me gustaría que esta noche hablasemos del tema.",
+                  "Me gustaría saber que opinas del vídeo y que piensas tú al respecto. Además, quiero que me digas si hay algún tema que para ti sea importante y aún no hayamos hablado. También tengo alguna pregunta preparada yo.",
+                  "Que tengas un buen día cariño. Te quiero."
+        ]
     },
 
     10: { // Perfume
@@ -198,10 +229,15 @@ window.ADVIENTO = {
       contador: "puntos",
       ultima: null,
       tarjetas: [
-        "Estoy tieso.",
-        "Segundo mensaje.",
-        ["Una tarjeta con varios párrafos.", "Se separan con una línea en blanco."],
-        "Último mensaje."
+        "Illo",
+        "Una jartá / Una mijilla",
+        "Estás apollardao",
+        "Estoy en la gloria bendita",
+        "No me enfado, pero me da coraje",
+        "Estoy guannio",
+        "Vaya bastinazo",
+        "Es chominá que briegues",
+        "Tu hija tiene un culo que mientras yo tenga cara no le va a faltar donde sentarse"
       ]
     },
 
@@ -258,14 +294,12 @@ window.ADVIENTO = {
       premio: "Candado abierto. Ya puedes abrir el paquete del día 19."
     },
 
-    20: { // Pensar nuestra vida juntos
-      tipo: "historia",
-      // mano: true,   // descomenta para que el texto salga con letra a mano
-      bloques: [
-        "Todo empezó con un mensaje que yo no sabía cómo contestar.",
-        { foto: "fotos/ambrona.JPEG", pie: "Ese día, en esa calle" },
-        "Otro párrafo cualquiera.",
-      ]
+    20: { // Pensar nuestra vida juntos 
+        tipo: "post",
+        titulo: "¿Qué es lo más importante en una relación?",
+        instagram: "https://www.instagram.com/reel/DYd4cdHN4DQ/?mdxt=MTB3eGF5YXJnaWh4eA==",
+        despues: ["Buenos días amor."
+        ]
     },
 
     21: { // Citas a distancia
