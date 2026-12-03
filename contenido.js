@@ -197,8 +197,20 @@ window.ADVIENTO = {
       tipo: "historia",
       // mano: true,   // descomenta para que el texto salga con letra a mano
       bloques: [
-        "Todo empezó con un mensaje que yo no sabía cómo contestar.",
-        { foto: "fotos/ambrona.JPEG", pie: "Ese día, en esa calle" },
+        "Buenos días mi amor.",
+        "Hoy vamos a ver como una cosa que iba a ser un 'polvo de dos noches' se ha convertido en el amor de mi vida:",
+        { foto: "fotos/capturas/capt_01.PNG",  pie: "20/08/2026" },
+        { foto: "fotos/capturas/capt_02.JPEG", pie: "06/09/2026" },
+        { foto: "fotos/capturas/capt_03.PNG",  pie: "11/09/2026" },
+        { foto: "fotos/capturas/capt_04.PNG",  pie: "11/09/2026" },
+        { foto: "fotos/capturas/capt_05.JPEG", pie: "19/09/2026" },
+        { foto: "fotos/capturas/capt_06.JPEG", pie: "23/09/2026" },
+        { foto: "fotos/capturas/capt_07.JPEG", pie: "27/09/2026" },
+        { foto: "fotos/capturas/capt_08.JPEG", pie: "30/09/2026" },
+        { foto: "fotos/capturas/capt_09.JPEG", pie: "15/10/2026" },
+        { foto: "fotos/capturas/capt_10.JPEG", pie: "21/10/2026" },
+        { foto: "fotos/capturas/capt_11.JPEG", pie: "08/11/2026" },
+        { foto: "fotos/capturas/capt_12.JPEG", pie: "17/11/2026" },
         "Otro párrafo cualquiera.",
       ]
     },
