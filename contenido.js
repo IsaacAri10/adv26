@@ -204,7 +204,7 @@ window.ADVIENTO = {
         "Empezamos a hablar todos los días, me hace mucha gracia pensar que al principio cuando nos despedíamos por la noche me decías: 'mañana si te apetece hablamos'. Poco a poco fuimos conociéndonos y claro, cada vez teníamos más ganas de vernos.",
         { foto: "fotos/capturas/capt_02.JPEG", pie: "06/09/2026" },
         "¿Quién te iba a decir que ibas a tener que explicarle a un chaval de Jaén cómo es tu forma natural de decirle a alguien que te gusta?",
-        { foto: "fotos/capturas/capt_03.png",  pie: "11/09/2026" },
+        { foto: "fotos/capturas/capt_03.JPEG",  pie: "11/09/2026" },
         "Ibamos descubriendo que a pesar de ser cada uno de un sitio muy diferente, coincidíamos en las cosas que son realmente importantes. Por ejemplo, en ser los dos un poco payasos:",
         { foto: "fotos/capturas/capt_05.JPEG", pie: "19/09/2026" },
         "Y, como te he dicho alguna vez, al principio todo esto me generaba muchísima curiosidad. Era un momento en el que no era capaz de abrirme con nadie y no estaba preparado para ningún tipo de relación. Pero llegaste tú, asi de repente, y todo esto empezó a cambiar. Me levantaba y quería hablar contigo, me hacías sentir muy bien, me sentía muy escuchado... Enamorarme de ti me ha salido muy natural y es lo más bonito que me ha pasado.",
