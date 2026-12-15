@@ -244,9 +244,9 @@ window.ADVIENTO = {
                   "Las relaciones a distancias tienen un montón de cosas malas, que todas se resumen en una: no poder estar con la persona que quieres tanto como te gustaría. A mi, por ejemplo, lo que más me duele es no poder estar contigo cuando tienes un mal día.",
                   "Sin embargo, esta relación contigo me ha enseñado algunas cosas muy buenas que han hecho a que vuelva a creer en que el amor sano si que existe:",
                   "· Una relación a distancia te obliga a elegir todos los días a tu pareja. Elegir estar juntos cuando lo más fácil sería irse.",
-                  "· No dar nunca las cosas por sentadas.",
-                  "· Intentar estar presente de otras maneras.",
-                  "· Los reencuentros.",
+                  "· No dar nunca las cosas por sentadas. Me encanta que nos digamos un millón de veces al día que nos queremos y que todos los días me demuestres que me eliges a mi.",
+                  "· Intentar estar presente de otras maneras. Uno de mis momentos favoritos del día es que nos llamemos por la noche y que me cuentes qué tal ha ido tu día.",
+                  "· Los reencuentros son increibles. Me encanta que no dejemos de besarnos ni de mimarnos el uno al otro cuando nos vemos, estaría todo el rato en la cama o en el sofá tumbado contigo. Aunque a veces tengamos que hacer planes de personas normales...",
                   "· La comunicación. Al estar lejos cualquier problemilla puede hacerse mucho más grande, entonces es muy importante hablar cualquier cosa que te preocupe. Ya sabes que este tema a veces nos cuesta un poco, pero creo que estamos construyendo una relación en la que los dos podemos hablar de cualquier cosa que nos preocupe, sabiendo que el otro nos va a escuchar, nos va a ayudar a superar esas dudas y, sobre todo, donde no sentirnos juzgados.",
                   "Estas cosas no significan que me guste estar asi, pero si que creo que esta experiencia nos va a venir muy bien cuando por fin podamos vivir juntos. Porque los dos sabremos cuánto nos ha costado llegar hasta ese punto y valoraremos cada mañana que nos levantemos uno al lado del otro.",
                   "Ya queda un poquito menos cariño. Te quiero mucho."
@@ -266,7 +266,6 @@ window.ADVIENTO = {
         "Estás apollardao",
         "Estoy en la gloria bendita",
         "No me enfado, pero me da coraje",
-        "Estoy guannio",
         "Vaya bastinazo",
         "Es chominá que briegues",
         "Tu hija tiene un culo que mientras yo tenga cara no le va a faltar donde sentarse"
@@ -274,12 +273,14 @@ window.ADVIENTO = {
     },
 
     15: { // Hacer planes juntos
-      tipo: "historia",
-      // mano: true,   // descomenta para que el texto salga con letra a mano
-      bloques: [
-        "Todo empezó con un mensaje que yo no sabía cómo contestar.",
-        { foto: "fotos/ambrona.JPEG", pie: "Ese día, en esa calle" },
-        "Otro párrafo cualquiera.",
+      tipo: "mensaje",
+      texto: [
+        "Buenos días amor.",
+        "Nos ha pasado un montón de veces que nos hemos pasado algún vídeo por insta y hemos dicho: que guay, esto tenemos que hacerlo. Pero claro, se queda ahí entre los millones de reels que nos enviamos.",
+        "La idea es que esto no nos vuelva a pasar. He pensado que podemos tener un botecito con papelitos de colores y en cada uno poner algún plan que nos apetezca hacer juntos. Podemos usar los colores para diferenciar planes en casa o en la calle, en el pueblo o en la montaña, planes de una tarde o para pasar un finde, o cualquier cosa que se nos ocurra.",
+        "Efectivamente, aquí debería haber un paquetito con el día 15 en el que estuviese el botecito y los papelitos de colores, pero se me ha olvidado, te lo debo.",
+        "Mientras tanto, podemos hacer una lista con las cosas que nos apetecería hacer juntos. Esta noche lo hablamos.",
+        "Te amo mi vida."
       ]
     },
 
