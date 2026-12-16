@@ -329,9 +329,12 @@ window.ADVIENTO = {
 
     20: { // Pensar nuestra vida juntos 
         tipo: "post",
-        titulo: "¿Qué es lo más importante en una relación?",
+        titulo: "Vision board 2027",
         instagram: "https://www.instagram.com/reel/DYd4cdHN4DQ/?mdxt=MTB3eGF5YXJnaWh4eA==",
-        despues: ["Buenos días amor."
+        despues: [
+          "Buenos días amor.",
+          "Hoy estamos juntos, asi que ven, dame un beso y te lo explico mejor en persona, ¿no?",
+          "Te amo mucho"
         ]
     },
 
