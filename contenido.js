@@ -335,13 +335,50 @@ window.ADVIENTO = {
         ]
     },
 
-    21: { // Citas a distancia
-      tipo: "historia",
-      // mano: true,   // descomenta para que el texto salga con letra a mano
-      bloques: [
-        "Todo empezó con un mensaje que yo no sabía cómo contestar.",
-        { foto: "fotos/ambrona.JPEG", pie: "Ese día, en esa calle" },
-        "Otro párrafo cualquiera.",
+    21: { // ¿Qué preferirías?
+      tipo: "tarjetas",
+      etiqueta: "¿Qué preferirías?",
+      titulo: "¿Qué preferirías?",
+      intro: "Buenos días mi amor. Esta noche, en la llamada, contestamos los dos. Pasamos tarjetas y vamos eligiendo que preferiríamos. Si se nos ocurre alguna más podemos hacerla también. Te quiero mucho.",
+      contador: false,
+      siguiente: "Siguiente",
+      ultima: null,
+      tarjetas: [
+        // Para reírse
+        "¿Dormir siempre con calcetines o no poder usar nunca calcetines?",
+        "¿Cantar todo lo que dices durante un día o hablar en rima durante otro?",
+        "¿Perder siempre el mando de la tele o perder siempre las llaves?",
+        "¿Tener que contestar a todo con un refrán o con una canción?",
+        "¿Un día sin hablar o un día sin móvil?",
+        "¿Tener hambre siempre a las 3 de la mañana o sueño siempre a las 3 de la tarde?",
+
+        // Para conocernos
+        "¿Una noche de manta y peli o una noche de fiesta con música?",
+        "¿Playa o montaña?",
+        "¿Madrugar y aprovechar el día o trasnochar y dormir hasta tarde?",
+        "¿Una casa grande en las afueras o un piso pequeño en el centro?",
+        "¿Viajar mucho y vivir en un sitio pequeño, o viajar poco y vivir en un sitio bonito?",
+        "¿Cocinar tú o que cocine yo?",
+        "¿Un plan improvisado o un plan organizado con semanas de antelación?",
+        "¿Una cena en un sitio elegante o un bocadillo en un banco con vistas?",
+        "¿Un verano sin parar o un otoño tranquilo?",
+
+        // Sobre nosotros
+        "¿Un fin de semana juntos en una ciudad que no conocemos o una semana entera en casa sin hacer nada?",
+        "¿Una videollamada de una hora cada día o un mensaje largo cada mañana?",
+        "¿Una carta escrita a mano o un vídeo grabado?",
+        "¿Un viaje en tren por Europa o un viaje en coche por carretera?",
+        "¿Una cita sorpresa o una cita que elegimos entre los dos?",
+        "¿Un regalo caro y de repente, o muchos regalos pequeños durante el año?",
+        "¿Vernos cada dos semanas durante un año o vernos un mes seguido y luego tres meses sin vernos?",
+
+        // Un poco más profundas
+        "¿Saber siempre lo que piensa la otra persona o que siempre te sorprenda?",
+        "¿Poder volver a un día de tu vida o poder ver un día de tu futuro?",
+        "¿Tener más tiempo libre o tener más energía?",
+        "¿Recordar siempre lo bueno o aprender siempre de lo malo?",
+        "¿Una vida muy tranquila o una vida con muchos cambios?",
+        "¿Ser muy bueno en una sola cosa o bastante bueno en muchas?",
       ]
     },
 
@@ -349,8 +386,7 @@ window.ADVIENTO = {
       tipo: "mensaje",
       texto: [
         "Buenos días amor.",
-        "Hoy vamos a hacer el vídeo este de pasarnos una foto cada hora para ver como de diferentes son nuestros días. Asi que ya sabes, tienes que pasarme una foto cada hora para que después podamos hacer el vídeo.",
-        "Acepto propuestas para hacer más trends de estos en pareja.",
+        "Hoy tienes que mandarme 5 fotos de cosas que te recuerden a mi y no decirme nada. Por la noche, yo te contaré por qué creo que me has pasado esa foto y tu me dirás si estás de acuerdo. Yo también te pasaré las fotos y hacemos lo mismo.",
         "Te quiero mucho cielo."
       ]
     },
