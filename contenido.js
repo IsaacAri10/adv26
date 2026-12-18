@@ -327,15 +327,26 @@ window.ADVIENTO = {
       premio: "Candado abierto. Ya puedes abrir el paquete del día 19."
     },
 
-    20: { // Pensar nuestra vida juntos 
-        tipo: "post",
-        titulo: "Vision board 2027",
-        instagram: "https://www.instagram.com/reel/DYd4cdHN4DQ/?mdxt=MTB3eGF5YXJnaWh4eA==",
-        despues: [
-          "Buenos días amor.",
-          "Hoy estamos juntos, asi que ven, dame un beso y te lo explico mejor en persona, ¿no?",
-          "Te amo mucho"
-        ]
+    20: { // Paseo con 10 fotos + mini álbum
+      tipo: "tarjetas",
+      etiqueta: "Paseo por Zaragoza",
+      titulo: "10 fotos, un paseo",
+      intro: "Buenos días mi amor. Hoy nos toca hacer cosas de personas normales (a partir de las 2). En cada tarjeta hay una ídea para una foto. Al final, cogemos las mejores y las ponemos en el diario para recordar estos días.",
+      contador: "numeros",
+      siguiente: "Siguiente foto",
+      ultima: null,
+      tarjetas: [
+        "Una foto de los dos que no sea un selfi.",
+        "Algo de color verde.",
+        "Un edificio, escaparate, árbol u objeto.",
+        "Una foto tuya.",
+        "Una foto mía.",
+        "Un detalle pequeño en el suelo, en una pared o en una ventana.",
+        "Los pies de los dos, juntos, en un sitio bonito.",
+        "Una foto del sitio más bonito que veáis, hecha cada uno por separado.",
+        "Algo que se pueda leer: un cartel gracioso, un nombre de calle o una frase en una pared.",
+        "Un momento que no hayamos planeado."
+      ]
     },
 
     21: { // ¿Qué preferirías?
