@@ -418,9 +418,17 @@ window.ADVIENTO = {
       tipo: "historia",
       // mano: true,   // descomenta para que el texto salga con letra a mano
       bloques: [
-        "Todo empezó con un mensaje que yo no sabía cómo contestar.",
-        { foto: "fotos/ambrona.JPEG", pie: "Ese día, en esa calle" },
-        "Otro párrafo cualquiera.",
+        "Feliz Navidad mi amor.",
+        "Ha llegado el último día y espero que hayas disfrutado un poco de este detallito (aunque algunos días hayan sido un poco caca). Mi intención era que nos sintiéramos un poquito más cerca en estos días más especiales y creo que eso si que lo he conseguido.",
+        "Voy a empezar hablando de mi 2026, que ha sido un muy buen año en todos los sentidos. He hecho un montón de planes con mis amigos, mi familia sigue bien, mi hermano ha aprobado la oposición,... En lo único que estaba muy desilusionado era en el amor.",
+        "Y de repente, en el momento menos pensado y en un lugar que nadie imaginaría, llegaste tú. Llegaste con tu forma de ser tan maravillosa y con esa sonrisa que no se te quita de la cara (y ese culo) para ponerlo todo patas arriba. Es que no me lo creía. ¿Cómo de increíble tiene que ser una persona para volver a hacerme creer en el amor estando a más de 400km de distancia? ¿Cómo se pasa de no querer nada con nadie a pensar en decorar nuestra casa juntos o el nombre de nuestro perrito?",
+        "Ahora que ya ha pasado un poco de tiempo y te conozco mejor todo tiene sentido. He tenido la suerte de encontrar a alguien que me escucha, que se preocupa por mi, que me demuestra cada día que quiere estar conmigo y que me quiere tal y como soy sin pretender cambiar nada. Es imposible no enamorarse de alguien así. Me gustaría decirte dos cosas:",
+        "Lo primero darte las gracias. Gracias por apostar por lo nuestro aunque las cosas sean difíciles. Por enseñarme lo que es querer bien y bonito, por hacerme sentir especial y por esta relación tan sana que tenemos. Gracias por escucharme y apoyarme siempre, por alegrarme los días y por poner todo de tu parte para que esto funcione. Gracias por quererme de esta manera tan tuya.",
+        "Y lo segundo decirte que voy a poner todo y más de mi parte para que sigas queriendo estar aquí. Que voy a demostrarte que te elijo cada día, que no quiero nada que no sea contigo. Eres la suerte de mi vida y voy a dar todo para que tú te sientas la persona más querida del mundo. Es lo mínimo que te mereces.",
+        "Eres el amor de mi vida y son las últimas navidades que vamos a pasar separados.",
+        "Te amo con todo mi ser.",
+        "PD: ya puedes abrir el paquete del día de hoy, espero que te guste.",
+        { foto: "fotos/juntos.JPEG", pie: "Para toda la vida." },
       ]
     }
     
